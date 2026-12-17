@@ -1,0 +1,8 @@
+{
+  "name": "Remix RootBox",
+  "description": "หน้าจอจำลอง Android แบบ Root พร้อมคลังเกมในเครื่องจำลองและวิธีติดตั้งง่ายๆ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

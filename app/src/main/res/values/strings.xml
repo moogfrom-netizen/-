@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RootBox</string>
+    <string name="nav_virtual_screen">หน้าจอจำลอง</string>
+    <string name="nav_game_store">คลังเกม</string>
+    <string name="nav_root_tools">เครื่องมือ Root</string>
+    <string name="nav_install_guide">วิธีติดตั้ง</string>
+    <string name="status_rooted">ROOT พร้อมใช้งาน • Magisk v27</string>
+    <string name="status_unrooted">โหมดปกติ (ปิด Root ชั่วคราว)</string>
+</resources>
